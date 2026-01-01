@@ -1,0 +1,23 @@
+{
+  "name": "zerolagmacd",
+  "version": "1.0.0",
+  "main": "ZeroLagMACD.js",
+  "scripts": {
+    "start": "node ZeroLagMACD.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "ccxt": "^4.5.10",
+    "dotenv": "^17.2.3",
+    "technicalindicators": "^3.1.0",
+    "ws": "^8.18.3"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^9.37.0",
+    "eslint": "^9.37.0",
+    "globals": "^16.4.0"
+  }
+}
